@@ -1,4 +1,3 @@
-
 # Property Appraisals – A Simple Guide to Understanding Your Property’s Value
 
 Buying, selling, or refinancing a property involves one crucial step — property appraisals. A property appraisal is a professional process that determines the fair market value of your property based on various factors such as location, size, condition, and recent market trends.
@@ -8,6 +7,7 @@ Many property owners find the concept confusing, but it doesn’t have to be. Un
 Whether it’s for residential property appraisals or commercial property appraisals, a professional valuation gives you an accurate picture of what your asset is worth in the current market.
 
 ## Property Appraisals Determine Market Value Accurately
+
 The main purpose of property appraisals is to provide an unbiased estimate of a property’s value. Certified valuers analyse key factors such as recent comparable sales, market demand, neighbourhood appeal, and the physical condition of the property.
 
 For residential property appraisals, this often involves inspecting features like the number of bedrooms, layout, upgrades, and land size. On the other hand, commercial property appraisals focus more on income potential, tenant occupancy, and business location advantages.
